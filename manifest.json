@@ -1,0 +1,20 @@
+{
+  "short_name": "Amwali",
+  "name": "اموالي - Amwali",
+  "icons": [
+    {
+      "src": "https://assets.website-files.com/6330105a320e0e0ed5adaf1c/6336e3521024a468d68372f8_icon-512w.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://assets.website-files.com/6330105a320e0e0ed5adaf1c/6336e3521024a468d68372f8_icon-512w.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#4338ca",
+  "background_color": "#f8fafc"
+}
